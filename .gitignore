@@ -1,0 +1,21 @@
+# Node
+node_modules/
+dist/
+build/
+
+# Terraform
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+*.tfvars
+*.tfvars.json
+
+# Mac
+.DS_Store
+
+# Logs
+*.log
+
+# Env
+.env
+.env.local
